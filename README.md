@@ -6,7 +6,7 @@ IDAB stands for **Inconsistency-Driven Attention Bilinear Modeling**. It address
 
 We constructed the **Heterogeneous Generation Pipeline Deepfake Dataset (HGP-DF)** from FaceForensics++ by recombining temporal segments from different versions of the same source video. The benchmark described in the paper contains 5,500 videos and 550,000 frames, including 1,000 single-state videos and 4,500 videos with heterogeneous generation pipelines. The six frame labels are `OR` (original), `DF` (DeepFakes), `F2F` (Face2Face), `FS` (FaceSwap), `FSh` (FaceShifter), and `NT` (NeuralTextures). A transition is labeled positive when consecutive frames have different source labels.
 
-The repository includes a subset of sample JSON annotations under [`HGP/`](HGP/), with examples from the training, validation, and test splits.
+The Releases includes a subset of sample JSON annotations under [`HGP/`](HGP/), with examples from the training, validation, and test splits.
 
 - [`HGP/HGP-figures/`](HGP/HGP-figures/) contains per-example `frame_label.json`, `video_label.json`, and `segments.json` files. They record frame-level source labels, the sources present in the video, and the labeled temporal segments, respectively.
 - [`HGP/HGP-videos/`](HGP/HGP-videos/) contains example videos and their companion JSON annotations.
